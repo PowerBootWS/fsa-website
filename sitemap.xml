@@ -4,7 +4,7 @@
   <!-- Core pages -->
   <url>
     <loc>https://fullsteamahead.ca/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -584,4 +584,34 @@
     <priority>0.6</priority>
   </url>
 
+  <url>
+    <loc>https://fullsteamahead.ca/articles/power-engineering-steam-time/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/failed-power-engineering-exam-twice/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/how-to-book-absa-power-engineering-exam/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/career-change-to-power-engineering/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/power-engineering-certificate-vs-diploma/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

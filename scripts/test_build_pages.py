@@ -329,10 +329,10 @@ def test_generated_hub_in_page_anchors_resolve_to_a_real_id(built):
 
 
 CARD_COUNTS = {
-    "articles/index.html": 62,
-    "articles/4th-class/index.html": 41,
-    "articles/3rd-class/index.html": 44,
-    "articles/2nd-class/index.html": 51,
+    "articles/index.html": 67,
+    "articles/4th-class/index.html": 46,
+    "articles/3rd-class/index.html": 47,
+    "articles/2nd-class/index.html": 53,
 }
 
 
