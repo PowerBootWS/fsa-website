@@ -4,7 +4,7 @@
   <!-- Core pages -->
   <url>
     <loc>https://fullsteamahead.ca/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -148,7 +148,7 @@
   <!-- Pillar pages -->
   <url>
     <loc>https://fullsteamahead.ca/articles/2nd-class-power-engineering-exam-guide/</loc>
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -453,21 +453,21 @@
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2nd-class-exam-papers/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2a3-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2a2-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -481,42 +481,42 @@
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-4a-exam-guide/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-4b-exam-guide/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-3a1-exam-guide/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-3a2-exam-guide/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-3b1-exam-guide/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-3b2-exam-guide/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -551,28 +551,28 @@
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2a1-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2b2-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2b3-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://fullsteamahead.ca/articles/sopeec-2b1-exam-guide/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -611,6 +611,24 @@
   <url>
     <loc>https://fullsteamahead.ca/articles/power-engineering-certificate-vs-diploma/</loc>
     <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/sopeec-exam-breakdown-by-chapter/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/power-engineering-study-focus-by-exam-weight/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fullsteamahead.ca/articles/power-engineering-exam-pass-rates/</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
