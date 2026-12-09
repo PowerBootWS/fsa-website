@@ -448,7 +448,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </button>
           <button type="button" class="cadence-option" data-cadence="annual" role="radio" aria-checked="false">
             <span class="cadence-name">One year
-              <span class="cadence-tag" id="cad-tag">6 months free</span>
+              <span class="cadence-tag" id="cad-tag">Half price</span>
             </span>
             <span class="cadence-price">$<span id="cad-annual-amount">894</span> once</span>
           </button>
@@ -646,10 +646,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         if (offersAnnual) {
           var yearOfMonthly = a.monthly * 12;
-          var freeMonths = Math.round((yearOfMonthly - a.amount) / a.monthly);
-          set('cad-monthly-amount', a.monthly);
+                    set('cad-monthly-amount', a.monthly);
           set('cad-annual-amount', a.amount);
-          set('cad-tag', freeMonths + ' months free');
+          set('cad-tag', 'Half price');
           cadenceOptions.forEach(function (o) {
             var on = o.dataset.cadence === cadence;
             o.classList.toggle('is-selected', on);
@@ -657,8 +656,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           });
           if (cadenceNote) {
             cadenceNote.textContent = cadence === 'annual'
-              ? '$' + a.amount + ' once, instead of $' + yearOfMonthly + ' across twelve months. That is ' + freeMonths
-                + ' months free, and it does not renew. All ' + a.papers + ' papers are included the whole year, so when you pass one you move on to the next without paying again.'
+              ? '$' + a.amount + ' once for a full year, instead of $' + yearOfMonthly + ' across twelve months. That is half the monthly price, and it does not renew. All ' + a.papers + ' papers are included the whole year, so when you pass one you move on to the next without paying again. Discount codes do not apply to the one-year plan because it is already half price.'
               : 'You pay for the months you actually study. Cancel any time, pick it back up when you start the next paper, and your progress is still there.';
           }
         }
